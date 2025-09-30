@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Domain Failover Manager",
+  "description": "A self-contained application for managing and monitoring a pool of domains for email marketing campaigns, with automated health checks and failover.",
+  "requestFramePermissions": []
+}
